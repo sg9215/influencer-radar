@@ -1,0 +1,18 @@
+# Local databases and generated reports - never commit personal data
+*.db
+*.sqlite*
+runs/
+output/
+*.xlsx
+!examples/*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Secrets and local overrides - never commit
+.env
+config.local.yaml
+cookies*/

@@ -1,0 +1,3 @@
+# Runtime dependencies (small, standard, pinned floors)
+pyyaml>=5.4      # config.yaml parsing (a tiny fallback parser ships in radar/mini_yaml.py)
+openpyxl>=3.0    # Excel workbook output
