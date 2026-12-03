@@ -1,0 +1,84 @@
+# Influencer Radar configuration
+# Everything here is configurable - the tool works for ANY client.
+# Copy this file, edit the client block, and pass --config yourfile.yaml.
+
+client:
+  # Who the campaign is for. Used in search terms, outreach templates
+  # (named as sponsor) and reports.
+  name: "Bharatiya Janata Party (BJP)"
+  sponsor_line: "Bharatiya Janata Party (BJP)"
+
+search_terms:
+  # Client name variants
+  primary: ["Bharatiya Janata Party", "BJP"]
+  # Party leaders (public figures) - extend freely
+  leaders: ["Narendra Modi", "Amit Shah", "JP Nadda"]
+  # Government / party schemes to track
+  schemes: []
+  # Hashtags
+  hashtags: ["#BJP"]
+  # Optional per-state variants. Keys must appear in the states list below.
+  per_state:
+    Maharashtra: ["BJP Maharashtra"]
+    "West Bengal": ["BJP Bengal"]
+
+# Collection languages (ISO-639-1). Language is auto-detected per post;
+# this list controls which languages are KEPT for analysis.
+languages: [en, hi, bn, ta, te, ml, mr, gu, pa, kn, or]
+
+# Indian states/UTs to include. Empty list = all states/UTs.
+# Used for per-state search variants and the state filter in reports.
+# A state is only ever attributed to an influencer if SELF-STATED in their
+# public bio - never inferred from content.
+states: []
+
+collection:
+  # Public data window for a run
+  time_window_days: 14
+  # Ignore authors below this follower count
+  min_followers: 5000
+  # Hard cap on agent-reach calls per run (rate-limit safety)
+  max_requests_per_run: 120
+  # Delay between agent-reach calls, seconds
+  delay_seconds: 2
+  # Platforms to collect from. agent-reach must report them as working.
+  # Twitter/X, Reddit, YouTube need a logged-in session in agent-reach
+  # (use a dedicated SECONDARY account - see README warnings).
+  platforms: [twitter, reddit, youtube, web, rss]
+
+privacy:
+  # DPDP-aligned retention: data older than this is purged automatically.
+  data_retention_days: 90
+
+scoring:
+  # Fit score component weights (must sum to 100). See references/fit-score.md
+  weights:
+    relevance: 25
+    engagement: 20
+    consistency: 15
+    followers: 10
+    language: 10
+    authenticity: 15
+    collab: 5
+  # Engagement rate sanity band - outside it, authenticity is questioned.
+  engagement_rate_band: [0.001, 0.15]
+
+# Domains counted as independent reputable sources for the "verified" claim
+# status (a claim needs TWO DISTINCT domains from this list).
+reputable_sources:
+  - pib.gov.in
+  - reuters.com
+  - thehindu.com
+  - indianexpress.com
+  - hindustantimes.com
+  - timesofindia.indiatimes.com
+  - bbc.com
+
+# Fact-checking organisations - a claim linked from one of these is
+# marked "disputed" and routed to the weekly digest for human review.
+fact_check_sources:
+  - altnews.in
+  - boomlive.in
+  - factchecker.in
+  - snopes.com
+  - politifact.com
