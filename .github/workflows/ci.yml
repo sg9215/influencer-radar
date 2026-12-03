@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.9", "3.10", "3.11", "3.12"]
+        python-version: ["3.10", "3.11", "3.12"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,6 +27,6 @@ jobs:
       - name: Engine self-check
         run: python scripts/radar.py selfcheck
       - name: Demo pipeline smoke test
-        run: python scripts/radar.py demo --out /tmp/demo-output
+        run: python scripts/radar.py demo --out demo-output
       - name: Verify demo workbook exists
-        run: test -s /tmp/demo-output/demo-influencer-radar.xlsx
+        run: test -s demo-output/demo-influencer-radar.xlsx
