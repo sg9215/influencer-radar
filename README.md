@@ -1,4 +1,10 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Influencer Radar" width="880">
+</p>
+
 # Influencer Radar
+
+**Vet influencer partnerships with evidence - not vibes.**
 
 Find, vet and manage paid influencers for a client campaign - using
 **public data only**, **read-only collection**, and **human review at
@@ -8,6 +14,12 @@ India (11 languages, all states/UTs), configurable for any client.
 Influencer Radar is a Claude Skill: a `SKILL.md` that teaches your AI
 agent exactly when and how to run each command, plus a tested Python
 engine (`radar/`) that does the work offline-first.
+
+[![CI](https://github.com/sg9215/influencer-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/sg9215/influencer-radar/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org)
+[![Dependencies](https://img.shields.io/badge/dependencies-2%20%28pyyaml%2C%20openpyxl%29-blue)](requirements.txt)
+[![Tests](https://img.shields.io/badge/tests-84-brightgreen)](tests/)
 
 ## What it does
 

@@ -3,6 +3,20 @@
 All notable changes to this project are documented here. The format
 follows Keep a Changelog and the project uses semantic versioning.
 
+## [1.0.1] - 2026-12-12
+
+### Added
+
+- `assets/banner.png`: 1600x420 README banner in the shared portfolio
+  design language (dark navy gradient, violet accent, radar motif with
+  rings, sweep and contacts).
+
+### Changed
+
+- README: banner at the top, a one-line tagline, and a badge row
+  (CI, license, Python, dependencies, tests). No code changes; the
+  engine, tests and security model are unchanged from 1.0.0.
+
 ## [1.0.0] - 2026-12-03
 
 ### Added
